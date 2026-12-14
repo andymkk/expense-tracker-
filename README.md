@@ -41,8 +41,6 @@ The API runs on `http://localhost:5555`, which is the proxy address the frontend
 | PATCH | `/expenses/<id>` | Update any fields of an expense | 200 |
 | DELETE | `/expenses/<id>` | Delete an expense | 204 |
 
-An expense takes `title`, `amount` (greater than 0), `category` and an optional `spent_on` date (`YYYY-MM-DD`, defaults to today).
-
 ## Errors
 
 Errors are returned as `{"errors": ["..."]}`.
